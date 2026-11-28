@@ -1,33 +1,45 @@
 # QARTA — Your menu. Digitally elevated.
 
-Responsive QR-first restaurant menu and ordering website with a restaurant admin workspace.
+QARTA is a premium, mobile-first QR menu and WhatsApp ordering template designed for restaurants, cafés and food businesses.
 
-## Features
-- Customer menu with categories, search, item pricing and cart
-- Dine-in, takeaway and delivery order submission
-- Restaurant email/password login and profile setup
-- Menu item create/edit/hide and image URL management
-- Incoming order dashboard, status updates and sales summary
-- English/French/Arabic language toggle and RTL layout
-- Supabase PostgreSQL backend with Row Level Security
-- Local demo preview when backend is not configured (local orders only)
+## Two separate links
 
-## Connect the live backend (one-time)
-1. Create a free project at https://supabase.com.
-2. Open SQL Editor, paste and run `database.sql` from this repository.
-3. In Project Settings → API, copy the Project URL and anon/public key.
-4. Put both values in `config.js`. Never expose the service_role key.
-5. Enable Email provider in Authentication. For testing, email confirmation can be temporarily disabled; for production, configure email delivery and keep verification enabled.
-6. Add your GitHub Pages URL to Authentication → URL Configuration redirect URLs.
-7. In GitHub repository Settings → Pages, deploy `main` from `/ (root)`.
-8. Open the site → Restaurant login → Create account. Verify/sign in, create your restaurant profile, then add menu items.
-9. Share the URL shown in Settings, with `?r=your-slug`, and generate a QR code for it.
+- **Customer menu:** `https://wadietaghzouti20-dot.github.io/qarta/`
+- **Restaurant admin:** `https://wadietaghzouti20-dot.github.io/qarta/admin.html`
+
+## How this GitHub-only edition works
+
+1. Customers browse the published `menu.json`, filter categories, search dishes and build a basket.
+2. At checkout, the site creates a formatted order and opens WhatsApp to the restaurant's configured number. The customer reviews and taps Send.
+3. The admin page edits the restaurant profile and menu in the browser.
+4. The admin downloads the updated `menu.json` and uploads/replaces that file in the GitHub repository.
+5. GitHub Pages publishes the change. No database, Supabase, Apps Script or paid API is required.
+
+## First setup
+
+1. Open the admin link.
+2. Enter the real restaurant name, WhatsApp number in international format (digits only, e.g. `213...`), category and description.
+3. Edit or delete the sample menu items and add the restaurant's real items, prices and optional image URLs.
+4. Save the draft and download `menu.json`.
+5. In the GitHub repository, upload/replace `menu.json` on the `main` branch.
+6. Wait for GitHub Pages to deploy, then open the customer link and test an order.
+
+## Important limitations — be transparent with clients
+
+- GitHub Pages is static hosting. It does not provide a private database, secure admin authentication, a live multi-device dashboard or automatic order storage.
+- The admin draft is stored in the current browser only. Download and upload `menu.json` to publish edits for all customers.
+- Orders are handed off to WhatsApp. They are not saved in a QARTA cloud dashboard; the restaurant receives them only after the customer taps Send.
+- Do not put passwords, private tokens or API secrets in this public repository.
+- For each restaurant customer, create a separate copy/repository and GitHub Pages site, configure that restaurant's menu and WhatsApp number, and share its own client and admin URLs.
+- Use real restaurant information and verify every price, allergen note, phone number and image before launch.
 
 ## Files
-- `index.html`: customer website and admin shell
-- `styles.css`: responsive styling
-- `app.js`: customer ordering and restaurant dashboard
-- `config.js`: public Supabase URL/key configuration
-- `database.sql`: PostgreSQL tables, indexes and row-level security
 
-Orders are stored centrally only after Supabase is configured. Public visitors can submit orders but cannot read orders; restaurant owners can only access their own restaurant's orders. Test on a second device before taking real orders. Supabase quotas and free-tier availability may change. No passwords or service-role keys belong in this repository.
+- `index.html` — customer-facing menu and checkout
+- `admin.html` — restaurant admin editor
+- `app.js` — menu rendering, basket and WhatsApp order generation
+- `admin.js` — profile/menu editor and JSON export
+- `styles.css` — responsive premium styling
+- `menu.json` — published restaurant profile and menu data
+
+QARTA · Your menu. Digitally elevated.
