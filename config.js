@@ -1,1 +1,0 @@
-window.QARTA_CONFIG={supabaseUrl:"",supabaseAnonKey:"",restaurantSlug:"qarta-demo"};
