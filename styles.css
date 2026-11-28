@@ -201,3 +201,9 @@ input,select,textarea{background:#fbfaf6;border:1px solid #d2ccc0;color:var(--in
  .adminintro h1{font-size:54px}
  .adminmark{width:75px;height:75px;font-size:44px}
 }
+
+/* Simple wordmark — no monograms, badges or decorative initials */
+.logo{font-size:15px;font-weight:600;letter-spacing:.08em}
+.logo b,.footnote>b,.plate,.adminmark{display:none!important}
+.footnote{min-height:55px;padding-top:18px;padding-bottom:18px}
+.footnote p{margin:0}
