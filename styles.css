@@ -207,3 +207,6 @@ input,select,textarea{background:#fbfaf6;border:1px solid #d2ccc0;color:var(--in
 .logo b,.footnote>b,.plate,.adminmark{display:none!important}
 .footnote{min-height:55px;padding-top:18px;padding-bottom:18px}
 .footnote p{margin:0}
+
+/* QR print utility */
+.qrresult{margin-top:22px;padding:22px;background:#fff;border:1px solid var(--line);text-align:center}.qrresult img{display:block;width:min(100%,320px);height:auto;margin:0 auto}.qrresult p{max-width:420px;margin:14px auto 0}.qrpanel>p{max-width:620px;line-height:1.7}
