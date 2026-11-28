@@ -90,3 +90,114 @@ input:focus,select:focus,textarea:focus{outline:1px solid #c5a16a}
 /* QARTA NIGHT EDITION — refined dark palette */
 :root{color-scheme:dark;--green:#0c1411;--ink:#f3f0e8;--paper:#0b100e;--muted:#a5afa7;--gold:#c9a66f;--lime:#d9c49b;--line:#303a34}
 body{background:#0b100e;color:#f3f0e8}header{background:#0e1512;border-color:#303a34}.hero{background:radial-gradient(ellipse at 76% 45%,#26392f 0%,#14221b 45%,#090f0c 100%)}.menu{background:#0b100e}.item,.panel,.order,.drawer,.admin{background:#141c17;color:#f3f0e8;border-color:#303a34}.item p,.panel p,.order p,.adminintro p:not(.eyebrow){color:#a5afa7}.photo{background:linear-gradient(135deg,#344238,#18251e)}input,select,textarea{background:#0c1410;color:#f3f0e8;border-color:#3b4a40}input:focus,select:focus,textarea:focus{outline:1px solid #c9a66f}.primary{background:#c9a66f;color:#111711}.primary:hover{background:#ddbd87}.small,.secondary{background:#202b24;color:#e9e3d5;border-color:#46554a}.small.dark{background:#c9a66f;color:#101711}.adminnotice,.notice,.publishsteps,.editbox{background:#1c2921;color:#e5e7df;border-color:#c9a66f}.adminnotice p,.publishsteps p{color:#c1c9c1}.adminfooter a,.navlink{color:#d9c49b}.categories button{background:#151f19;color:#c7d0c8;border-color:#455248}.categories button.active{background:#c9a66f;color:#111711;border-color:#c9a66f}.add{background:#26372c;color:#ead9b9}.footnote{border-color:#303a34}.footnote strong{color:#f3f0e8}footer{background:#080d0b;color:#98a49a}.adminitem{border-color:#303a34}.adminitem small,.empty,.fineprint,.adminfooter{color:#a5afa7}.danger{color:#efa59b}.secondary{color:#e4d1ac}.adminmark{border-color:#c9a66f;color:#c9a66f}#toast{background:#c9a66f;color:#101711}.importlabel{cursor:pointer}
+
+
+/* QARTA — EDITORIAL PRINT EDITION */
+:root{
+  color-scheme:light;
+  --green:#1d2521;
+  --ink:#20221f;
+  --paper:#f2efe7;
+  --muted:#77766e;
+  --gold:#d94d32;
+  --lime:#e5ddd0;
+  --line:#d7d2c7;
+  --serif:'Instrument Serif',Georgia,serif;
+  --sans:'DM Sans',Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink)}
+.ribbon{background:#d94d32;color:#fff;text-align:left;padding:10px 7vw;font-size:9px;letter-spacing:.17em}
+header{height:82px;background:var(--paper);padding:0 7vw;border-bottom:1px solid var(--ink)}
+.logo{gap:12px;color:var(--ink);letter-spacing:.12em}
+.logo b{width:36px;height:36px;border:1px solid var(--ink);color:var(--ink);font:26px var(--serif)}
+.logo small{color:#77766e;letter-spacing:.1em}
+nav button{color:var(--ink)}
+nav button:last-child{border:1px solid var(--ink);padding:12px 16px}
+nav i{background:var(--gold);color:white;border-radius:0}
+.navlink{color:var(--ink);border:0;text-decoration:none;font-size:10px}
+.hero{min-height:410px;background:#e8e3d8;color:var(--ink);padding:68px 10vw;position:relative}
+.hero:after{content:"";position:absolute;right:8vw;top:50%;width:260px;height:260px;transform:translateY(-50%);border:1px solid #c7bfb1;border-radius:50%;pointer-events:none}
+.hero h1{font:400 clamp(62px,8vw,104px)/.88 var(--serif);letter-spacing:-.035em;max-width:680px}
+.hero h1 em{color:var(--gold);font-style:italic}
+.hero p:not(.eyebrow){color:#5f6059;font-size:13px;max-width:350px;line-height:1.75}
+.eyebrow{color:var(--gold);font-size:9px;letter-spacing:.18em}
+.meta{color:#66665f}
+.plate{width:210px;height:210px;background:transparent;border:1px solid #bcb4a7;border-radius:50%;box-shadow:none;z-index:1}
+.plate:before{content:"QARTA";position:absolute;top:28px;font:9px var(--sans);letter-spacing:.25em;color:#77766e}
+.plate span{font:italic 100px var(--serif);color:var(--gold)}
+.plate small{right:-15px;bottom:0;color:var(--gold);font-size:8px}
+.menu{max-width:1400px;padding:76px 8vw 100px;background:var(--paper)}
+.sectionhead{margin-bottom:32px}
+.sectionhead h2,.drawer h2,.admin h2{font:400 48px/1 var(--serif);letter-spacing:-.02em}
+.sectionhead h2 span,.drawer h2 span,.admin h2 span{color:var(--gold)}
+#search{background:transparent;border:0;border-bottom:1px solid #aaa398;color:var(--ink);font-size:12px}
+.categories{border-bottom:1px solid var(--line);gap:7px}
+.categories button{background:transparent;border:1px solid #c9c3b8;border-radius:0;color:#55564f;padding:10px 16px;font-size:10px}
+.categories button.active{background:var(--ink);border-color:var(--ink);color:#fff}
+.items{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 20px;margin-top:32px}
+.item{background:transparent;border:0;border-bottom:1px solid var(--line);padding-bottom:16px}
+.photo{height:210px;background:#e4dfd4;border:0}
+.photo span{font:italic 76px var(--serif);color:#c9c1b5}
+.itembody{padding:16px 0 0}
+.item h3{font:400 25px/1.05 var(--serif);letter-spacing:-.01em}
+.price{font-size:11px;color:var(--gold);padding-top:4px}
+.item p{font-size:11px;color:#77766e;line-height:1.65;min-height:38px}
+.add{background:transparent;border:1px solid #bdb6aa;color:var(--ink);padding:13px;text-align:left;letter-spacing:.08em;font-size:9px}
+.add:hover{background:var(--gold);border-color:var(--gold);color:#fff}
+.footnote{border-top:1px solid var(--line);background:var(--paper);padding:26px 8vw}
+.footnote>b{border-color:var(--ink);color:var(--ink)}
+.footnote strong{color:var(--ink)}
+footer{background:#1d2521;color:#d4d0c7;padding:23px 7vw}
+.shade{background:#20221fb3}
+.drawer,.admin{background:var(--paper);color:var(--ink)}
+.x{color:var(--ink)}
+input,select,textarea{background:#fbfaf6;border:1px solid #d2ccc0;color:var(--ink);border-radius:0}
+.primary{background:var(--gold);color:#fff;border:1px solid var(--gold);border-radius:0}
+.primary:hover{background:#bd3e27}
+.small,.secondary{background:transparent;color:var(--ink);border:1px solid #c9c3b8;border-radius:0}
+.small.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+.panel,.order{background:#f8f6f0;border:1px solid var(--line);border-radius:0;box-shadow:none}
+.adminmain{max-width:1120px}
+.adminintro{border-bottom:1px solid var(--line);margin-bottom:25px}
+.adminintro h1{font:400 clamp(58px,8vw,90px)/.9 var(--serif);letter-spacing:-.03em;color:var(--ink)}
+.adminintro h1 em{color:var(--gold)}
+.adminintro p:not(.eyebrow){color:#77766e}
+.adminmark{border:1px solid var(--ink);border-radius:0;color:var(--gold);font:italic 80px var(--serif);transform:rotate(-5deg)}
+.adminnotice,.notice{background:#e8e3d8;border:0;border-left:3px solid var(--gold);color:#55564f}
+.adminnotice p{color:#55564f}
+.panel{padding:26px;margin:18px 0}
+.paneltitle h2,.editbox h3{font:400 38px var(--serif);color:var(--ink)}
+.paneltitle h2 span{color:var(--gold)}
+.formgrid label{color:#66665f}
+.publishsteps,.editbox{background:#e8e3d8;color:var(--ink);border:0}
+.publishsteps p{color:#5f6059}
+.adminitem{border-color:var(--line)}
+.adminitem small,.fineprint,.adminfooter{color:#77766e}
+.adminfooter{border-color:var(--line)}
+.adminfooter a{color:var(--gold)}
+#toast{background:var(--ink);color:#fff;border-left:3px solid var(--gold)}
+@media(max-width:750px){
+ .ribbon{padding-left:5vw}
+ .hero{padding:56px 7vw;min-height:390px}
+ .hero:after{right:-100px;width:230px;height:230px}
+ .plate{width:150px;height:150px}
+ .plate span{font-size:75px}
+ .hero h1{font-size:clamp(58px,12vw,78px)}
+ .menu{padding:54px 6vw 70px}
+ .items{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+ .photo{height:145px}
+ .item h3{font-size:20px}
+}
+@media(max-width:440px){
+ .hero{min-height:370px}
+ .hero h1{font-size:58px}
+ .plate{opacity:.45;right:-35px}
+ .items{gap:16px 10px}
+ .photo{height:112px}
+ .item h3{font-size:18px}
+ .itembody{padding-top:12px}
+ .item p{font-size:10px}
+ .adminintro h1{font-size:54px}
+ .adminmark{width:75px;height:75px;font-size:44px}
+}
