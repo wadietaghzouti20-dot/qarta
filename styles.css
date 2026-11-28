@@ -33,3 +33,56 @@
 .adminfooter a{color:var(--green);text-decoration:none}
 .empty{color:var(--muted);font-size:12px;padding:20px 0}
 @media(max-width:600px){.adminmain{padding:30px 5vw 55px}.adminintro{padding:20px 0 28px}.adminmark{width:85px;height:85px;font-size:42px}.adminintro h1{font-size:48px}.panel{padding:18px}.formgrid{grid-template-columns:1fr}.formgrid .wide{grid-column:auto}.adminitem{align-items:flex-start;flex-direction:column}.adminfooter{display:block}.adminfooter span{display:block;margin-top:8px}.navlink{font-size:9px}}
+
+
+/* QARTA NIGHT EDITION */
+:root{--green:#101b19;--ink:#f0eee7;--paper:#101412;--muted:#a0aaa2;--gold:#c5a16a;--lime:#d6c39b;--line:#303b36}
+body{background:#101412;color:#f0eee7}
+header{background:#111916;border-color:#303b36}
+.logo{color:#f0eee7}
+.logo small{color:#9da89f}
+nav button,.link{color:#e8e7df}
+nav button:last-child{border-color:#48534d}
+nav i{background:#c5a16a;color:#101412}
+.ribbon{background:#080e0c;color:#d8c39d}
+.hero{background:radial-gradient(ellipse at 78% 45%,#283a32 0%,#15231e 42%,#0c1411 100%);color:#f3f0e8}
+.hero h1 em,.adminintro h1 em{color:#c5a16a}
+.hero p:not(.eyebrow){color:#b6c0b8}
+.meta{color:#aab6ad}
+.plate{background:radial-gradient(circle,#d7d0bf 0 40%,#9e988a 41% 44%,#e4dece 45% 65%,#8c877a 66% 68%,#c9c1af 69%);box-shadow:0 22px 65px #0008}
+.plate span{color:#17231d}
+.menu{background:#101412}
+.sectionhead h2,.drawer h2,.admin h2{color:#f0eee7}
+#search{color:#f0eee7;border-color:#536057}
+#search::placeholder,input::placeholder,textarea::placeholder{color:#7f8a82}
+.categories{border-color:#303b36}
+.categories button{border-color:#46534b;color:#c1c9c2;background:#151d19}
+.categories button.active{background:#c5a16a;color:#111814;border-color:#c5a16a}
+.item,.panel,.order,.drawer,.admin{background:#171f1b;color:#f0eee7;border-color:#303b36}
+.photo{background:linear-gradient(135deg,#36443b,#1d2922)}
+.item p,.panel p,.order p,.admin>p,#auth>p:not(.eyebrow){color:#a7b1a9}
+.add{background:#26352d;color:#e9d6b4}
+.add:hover{background:#34483b}
+.footnote{border-color:#303b36;color:#9da89f}
+.footnote strong{color:#f0eee7}
+footer{background:#0b100e;color:#8e9a91}
+.shade{background:#020605c9}
+.drawer,.admin{background:#141c18}
+input,select,textarea{background:#0e1512;color:#f0eee7;border-color:#3a4940}
+input:focus,select:focus,textarea:focus{outline:1px solid #c5a16a}
+.primary{background:#c5a16a;color:#111814}
+.primary:hover{background:#d5b781}
+.small,.secondary{background:#202b25;color:#e8e6dc;border-color:#46534b}
+.small.dark{background:#c5a16a;color:#111814;border-color:#c5a16a}
+.pill{background:#28382f;color:#e2d2b1}
+.stat,.adminnotice,.notice,.publishsteps,.editbox{background:#202b25;color:#e4e5dd;border-color:#c5a16a}
+.adminintro h1{color:#f0eee7}
+.adminintro p:not(.eyebrow),.fineprint,.adminfooter{color:#9eaaa1}
+.adminmark{border-color:#c5a16a;color:#c5a16a}
+.paneltitle h2,.editbox h3{color:#f0eee7}
+.adminitem{border-color:#303b36}
+.adminitem small,.empty{color:#a2ada4}
+.secondary{color:#e6d5b6}
+.adminfooter{border-color:#303b36}
+.danger{color:#e49b91}
+#toast{background:#c5a16a;color:#101412}
