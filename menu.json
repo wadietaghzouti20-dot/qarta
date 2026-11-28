@@ -1,55 +1,28 @@
 {
   "restaurant": {
-    "name": "Maison QARTA",
-    "description": "A considered menu, made for good moments. Replace these sample details with your restaurant's real information.",
-    "category": "RESTAURANT · ORAN",
-    "whatsapp": "",
+    "name": "le palais des gouts",
+    "description": "A considered menu, made for good moments.",
+    "category": "gastronomie italienne",
+    "whatsapp": "213698036242",
     "currency": "DA",
     "address": ""
   },
   "items": [
     {
-      "id": "dish-001",
-      "name": "Garden Burrata",
-      "description": "Creamy burrata, ripe tomatoes, basil oil and toasted sourdough.",
-      "price": 1850,
-      "category": "Starters",
-      "image_url": "",
-      "available": true
-    },
-    {
-      "id": "dish-002",
-      "name": "Citrus Sea Bass",
-      "description": "Pan-seared sea bass, lemon and seasonal greens.",
-      "price": 2600,
+      "id": "item-1795903610349",
+      "name": "pizza",
+      "description": "",
+      "price": 1200,
       "category": "Mains",
       "image_url": "",
       "available": true
     },
     {
-      "id": "dish-003",
-      "name": "Slow Roast Chicken",
-      "description": "Herb-roasted chicken, golden potatoes and garlic jus.",
-      "price": 2200,
+      "id": "item-1795904344136",
+      "name": "spaghetti",
+      "description": "",
+      "price": 800,
       "category": "Mains",
-      "image_url": "",
-      "available": true
-    },
-    {
-      "id": "dish-004",
-      "name": "Pistachio Cloud",
-      "description": "Vanilla cream, pistachio praline and crisp pastry.",
-      "price": 950,
-      "category": "Desserts",
-      "image_url": "",
-      "available": true
-    },
-    {
-      "id": "dish-005",
-      "name": "House Lemonade",
-      "description": "Fresh lemon, mint and blossom honey.",
-      "price": 550,
-      "category": "Drinks",
       "image_url": "",
       "available": true
     }
