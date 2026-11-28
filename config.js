@@ -1,0 +1,2 @@
+/* QARTA configuration. Add your Supabase project URL and anon key here after creating a project. Never put a service_role key in this file. */
+window.QARTA_CONFIG = { supabaseUrl: "", supabaseAnonKey: "", restaurantSlug: "qarta-demo" };
